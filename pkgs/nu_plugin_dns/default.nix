@@ -7,16 +7,16 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "nu_plugin_dns";
-  version = "4.0.8";
+  version = "4.0.9";
 
   src = fetchFromGitHub {
     owner = "dead10ck";
     repo = "nu_plugin_dns";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-elJ7iPxCZMZfiGi1OBpPdIV2PeUaouZQXrxIPHXevvk=";
+    hash = "sha256-FHGe42cFEadLtZlE8f5dD91aEMDZotYKbS26skmIcQo=";
   };
 
-  cargoHash = "sha256-nfTTRJuHGcUulj/t8jgUARccep0WMYVQqPDaOnWnfBM=";
+  cargoHash = "sha256-Yo8wfWuhBfsulLUy+hxiy3hPvKm1o6Z7sVOnwF8Lilw=";
 
   nativeBuildInputs = [ pkg-config ] ++ lib.optionals stdenv.cc.isClang [ rustPlatform.bindgenHook ];
 
